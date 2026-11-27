@@ -20,8 +20,6 @@ const CONFIG = {
     refineryOperator:     27.00,   // 1 per shift
     qualityControlTech:   25.00,   // 1 per shift
     rawSugarLoader:       25.00,   // 1 per shift
-    shipper1:             27.00,   // Shipper 1
-    shipper2:             23.50,   // Shipper 2
     maintenanceTech1:     27.00,   // Maintenance Tech 1
     maintenanceTech2:     24.00,   // Maintenance Tech 2
   },
@@ -34,8 +32,6 @@ const CONFIG = {
     refineryOperator:     1,
     qualityControlTech:   1,
     rawSugarLoader:       1,
-    shipper1:             1,
-    shipper2:             1,
     maintenanceTech1:     1,
     maintenanceTech2:     1,
   },
@@ -83,6 +79,7 @@ const CONFIG = {
     dry: [
       { id: "DS_N", label: "North Dry Silo",    capacity: 980, unit: "MT" },
       { id: "DS_S", label: "South Dry Silo",    capacity: 980, unit: "MT" },
+      { id: "DS_ORG", label: "Organic Silo",    capacity: 200, unit: "MT" },
     ],
     molasses: [
       // Add molasses silo details when available
